@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. |
+| [Basic Autograd](https://www.tensortonic.com/problems/pytorch-basic-autograd?utm_source=github&utm_medium=community&utm_campaign=solutions) | Use PyTorch autograd to evaluate a scalar function and return its derivative at every supplied input value. |
 | [Tensor Operations](https://www.tensortonic.com/problems/pytorch-tensor-arithmetic?utm_source=github&utm_medium=community&utm_campaign=solutions) | Perform common element-wise and matrix tensor operations: add, multiply, matmul, power, and max. |
 | [Tensor Factory](https://www.tensortonic.com/problems/pytorch-tensor-creation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Create PyTorch tensors with zeros, ones, or a constant fill value using the requested shape and dtype. |
 | [Tensor Shape Manipulation](https://www.tensortonic.com/problems/pytorch-tensor-reshape?utm_source=github&utm_medium=community&utm_campaign=solutions) | Reshape tensors using three common PyTorch operations: flatten to collapse into 1D, squeeze to remove size-1 dimensions. |
